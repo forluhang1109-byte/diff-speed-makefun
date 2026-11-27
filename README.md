@@ -1,7 +1,12 @@
 # make.fun diff-speed-01-run-20261126 entry
 
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/forluhang1109-byte/diff-speed-makefun/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/forluhang1109-byte/diff-speed-makefun/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
 Faster drop-in for `makefun-diff` 1.0.0: `solve.js` returns byte-identical
 patch output to the house baseline, ~3x faster on the practice set.
+See the [make.fun bounty page](https://make.fun/bounty/diff-speed-01-run-20261126).
 
 ## How it is faster
 
